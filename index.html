@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="style.css">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
   <script src="booking.js" defer></script>
+  <script src="reviews.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -1125,15 +1126,58 @@
 
         <div class="review-form-panel" id="write-review">
           <h3>How was your stay?</h3>
-          <p class="review-note">Give your stay a star rating and leave a private review for the host.</p>
-          <iframe
-            class="review-form-frame"
-            src="https://docs.google.com/forms/d/e/1FAIpQLSdsJYw6wfbNxTbMwD4sMPNyqdhVP88qnsDWiC9Z9Dg0AUARdg/viewform?embedded=true"
-            title="Divine Stay guest review form"
-            width="640"
-            height="660"
-            loading="lazy"></iframe>
-          <a class="review-form-fallback" href="https://docs.google.com/forms/d/e/1FAIpQLSdsJYw6wfbNxTbMwD4sMPNyqdhVP88qnsDWiC9Z9Dg0AUARdg/viewform" target="_blank" rel="noopener noreferrer">Open the review form in a new tab</a>
+          <p class="review-note" id="review-public-note">Your rating and review will appear publicly here. Leave the name blank to post as “Guest”. Please leave out contact details and booking references.</p>
+          <form class="site-review-form" id="guest-review-form" data-endpoint="https://divine-stay-guest-reviews.satvik-nayak-4248.chatgpt.site/reviews" aria-describedby="review-public-note">
+            <fieldset class="review-rating">
+              <legend>Your rating</legend>
+              <div class="review-rating-options">
+                <label>
+                  <input type="radio" name="rating" value="1" aria-label="1 star" required>
+                  <span aria-hidden="true">★</span>
+                </label>
+                <label>
+                  <input type="radio" name="rating" value="2" aria-label="2 stars" required>
+                  <span aria-hidden="true">★</span>
+                </label>
+                <label>
+                  <input type="radio" name="rating" value="3" aria-label="3 stars" required>
+                  <span aria-hidden="true">★</span>
+                </label>
+                <label>
+                  <input type="radio" name="rating" value="4" aria-label="4 stars" required>
+                  <span aria-hidden="true">★</span>
+                </label>
+                <label>
+                  <input type="radio" name="rating" value="5" aria-label="5 stars" required>
+                  <span aria-hidden="true">★</span>
+                </label>
+              </div>
+            </fieldset>
+            <div class="field">
+              <label for="public-review-name">Display name <span>(optional)</span></label>
+              <input id="public-review-name" name="name" type="text" maxlength="60">
+            </div>
+            <div class="field">
+              <label for="public-review-text">Your review</label>
+              <textarea id="public-review-text" name="review" rows="4" minlength="5" maxlength="1000" required></textarea>
+            </div>
+            <div hidden>
+              <label for="review-website">Leave this field blank</label>
+              <input id="review-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="review-submit">
+              <button class="btn btn-solid" type="submit" disabled>Post review</button>
+              <p id="review-form-status" class="review-note" role="status"></p>
+            </div>
+            <noscript><p>Enable JavaScript to post and read guest reviews.</p></noscript>
+          </form>
+        </div>
+
+        <div class="site-review-feed" aria-labelledby="site-review-title">
+          <h3 id="site-review-title">Reviews from this website</h3>
+          <p id="review-list-status" class="review-note" role="status"></p>
+          <ul class="reviews-grid site-review-list" id="site-review-list"></ul>
+          <button class="btn btn-outline" type="button" id="site-review-more" hidden>Load more reviews</button>
         </div>
       </div>
     </section>
