@@ -1739,6 +1739,50 @@ html[data-mode="dark"] .tier-list li::before { color: var(--accent); }
 html[data-mode="dark"] .place-link { color: var(--accent); }
 .place-link:hover { text-decoration: underline; }
 
+.place-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.3rem;
+  background: var(--bg-surface-2);
+}
+
+.place-photo-link {
+  align-self: flex-start;
+  color: var(--ink);
+  font-size: 0.83rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.guide-photo-credits {
+  margin-top: 1.15rem;
+  color: var(--ink-muted);
+  font-size: 0.85rem;
+}
+
+.guide-photo-credits summary {
+  width: fit-content;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.guide-photo-credits p { margin-top: 0.5rem; }
+
+.guide-photo-credits ul {
+  margin-top: 0.45rem;
+  padding-inline-start: 1.4rem;
+}
+
+.guide-photo-credits a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 /* Suggested Itineraries */
 .itinerary-box {
   margin-top: 2.5rem;
