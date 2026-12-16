@@ -1,66 +1,1291 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-mode="dark" data-theme="dark-twilight">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#183b32">
-<meta name="description" content="Stay in Gangavali near Gokarna. Explore Divine Stay, find nearby beaches and temples, and request a booking on WhatsApp.">
-<title>Divine Stay | Gokarna Homestay & Booking</title>
-<link rel="stylesheet" href="style.css">
-<script src="booking.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07101f" id="meta-theme-color">
+  <meta name="description" content="Divine Stay Gokarna — Coastal homestay in Gangavali, Gokarna, Karnataka. Explore 11 DSLR-grade HD 360° panoramas, guided video walkthrough, AC balcony suites, 14 famous Gokarna beaches, temples &amp; caves, and direct WhatsApp booking.">
+  <title>Divine Stay Gokarna | Coastal Sanctuary &amp; HD 360° Virtual Tour</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="booking.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="header wrap">
-<a href="#" class="brand">Divine Stay<span>HOMESTAY</span></a>
-<nav aria-label="Main navigation"><a href="#stay">The stay</a><a href="#tour">Video tour</a><a href="#gokarna">Explore Gokarna</a><a class="button dark" href="#booking">Book your stay</a></nav>
-</header>
-<main id="main">
-<section class="hero" aria-labelledby="title">
-<div class="hero-inner wrap"><p class="locale">GANGAVALI · NEAR GOKARNA</p><h1 id="title">Divine Stay</h1><p>Air-conditioned guest rooms and a balcony overlooking palms and tiled rooftops.</p><div class="actions"><a class="button gold" href="#booking">Check availability</a><a class="button outline" href="#gokarna">Explore Gokarna</a></div></div>
-</section>
-<section class="wrap section" id="stay" aria-labelledby="stay-title">
-<h2 id="stay-title">Explore the stay</h2>
-<div class="gallery">
-<article><img src="media/guest-room.webp" alt="Guest room with a made bed and indoor seating" loading="lazy" width="1280" height="800"><div><h3>Guest room</h3><p>A made-up bed, air conditioning and a place to sit.</p></div></article>
-<article><img src="media/balcony.webp" alt="Balcony with a chair and table facing the rooftops" loading="lazy" width="1280" height="800"><div><h3>Balcony seating</h3><p>Take a seat and look out over the neighbourhood.</p></div></article>
-<article><img src="media/bathroom.webp" alt="Tiled bathroom with mirror, sink and shower" loading="lazy" width="1280" height="800"><div><h3>Bathroom</h3><p>A tiled shower area and a washbasin with a mirror.</p></div></article>
-</div>
-</section>
-<section class="tour" id="tour" aria-labelledby="tour-title">
-<div class="wrap tour-grid">
-<div class="tour-copy"><h2 id="tour-title">Take a look inside</h2><p>Follow the tour from the entrance landing through the guest rooms and out to the balcony.</p></div>
-<video controls playsinline preload="none" poster="media/landing.webp" aria-label="Divine Stay video tour with room labels and instrumental music"><source src="media/tour.mp4" type="video/mp4"><a href="media/tour.mp4">Download the video tour</a></video>
-</div>
-</section>
-<section class="guide" id="gokarna" aria-labelledby="guide-title"><div class="wrap section">
-<div class="guide-intro"><h2 id="guide-title">Explore Gokarna</h2><p>Spend a day between beach coves, temple streets and the laterite walls of Mirjan Fort.</p></div>
-<div class="filter" aria-label="Filter attractions" hidden><button type="button" data-filter="all" aria-pressed="true">All places</button><button type="button" data-filter="beaches" aria-pressed="false">Beaches</button><button type="button" data-filter="culture" aria-pressed="false">Temples &amp; heritage</button></div>
-<div class="place-grid"><article class="place" data-kind="beaches"><span class="kind">Beaches</span><h3>Gokarna Main Beach</h3><strong>~2.8 km</strong><p>The town beach beside Gokarna’s temple quarter.</p><a href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Gokarna+Main+Beach" aria-label="Get directions for Gokarna Main Beach">Get directions</a></article><article class="place" data-kind="beaches"><span class="kind">Beaches</span><h3>Kudle Beach</h3><strong>~4.8 km</strong><p>A broad crescent of sand with beach cafés and sunset views.</p><a href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Kudle+Beach+Gokarna" aria-label="Get directions for Kudle Beach">Get directions</a></article><article class="place" data-kind="beaches"><span class="kind">Beaches</span><h3>Om Beach</h3><strong>~5.5 km</strong><p>Two coves form the distinctive Om shape along this stretch of coast.</p><a href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Om+Beach+Gokarna" aria-label="Get directions for Om Beach">Get directions</a></article><article class="place" data-kind="beaches"><span class="kind">Beaches</span><h3>Half Moon Beach</h3><strong>~2.2 km on foot from Om Beach</strong><p>A small cove reached by coastal trail from Om Beach or by boat.</p><a href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Om+Beach+Gokarna" aria-label="Route to Om Beach for Half Moon Beach">Route to Om Beach</a></article><article class="place" data-kind="beaches"><span class="kind">Beaches</span><h3>Paradise Beach</h3><strong>~6.4 km</strong><p>A tucked-away beach to reach by trail or boat. Continue on foot from Belekan or ask about boats.</p><a href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Belekan+Beach+Gokarna" aria-label="Route to Belekan for Paradise Beach">Route to Belekan</a></article><article class="place" data-kind="culture"><span class="kind">Culture</span><h3>Mahabaleshwar Temple</h3><strong>~2.9 km</strong><p>A historic Shiva temple near Gokarna’s Main Beach.</p><a href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Mahabaleshwar+Temple+Gokarna" aria-label="Get directions for Mahabaleshwar Temple">Get directions</a></article><article class="place" data-kind="culture"><span class="kind">Culture</span><h3>Mirjan Fort</h3><strong>~14.8 km</strong><p>Walk among laterite walls, bastions and grassy courtyards near Kumta.</p><a href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Mirjan+Fort" aria-label="Get directions for Mirjan Fort">Get directions</a></article></div>
-<p class="distance-note">Distances are approximate straight-line measurements from the homestay pin, except the marked Half Moon Beach trail distance. Open directions for route distances and travel times.</p>
-<p class="sources"><a href="https://karnatakatourism.org/en/destinations/gokarna/">Karnataka Tourism guide</a> · <a href="https://uttarakannada.nic.in/en/tourist-place/gokarna/">Uttara Kannada district guide</a></p>
-</div></section>
-<section id="location" class="wrap section location" aria-labelledby="location-title">
-<div><h2 id="location-title">Find Divine Stay</h2><p>Gangavali area, near Gokarna, Karnataka</p><p class="pin-note">Look for <strong>Divine Nest Home Stay</strong> on Google Maps.</p><a class="button dark" href="https://maps.app.goo.gl/VEz881x2S3jitKN29?g_st=aw">Open property map</a></div>
-<img src="media/landing.webp" alt="Palm trees beside the homestay’s entrance landing" width="1280" height="800" loading="lazy">
-</section><section class="wrap section booking" id="booking" aria-labelledby="booking-title">
-<div><h2 id="booking-title">Book your stay</h2><p>Send your dates to Divine Stay on WhatsApp. The host will reply with availability and rates, then confirm your reservation.</p><a href="https://wa.me/919606895609">WhatsApp +91 96068 95609</a></div>
-<form id="booking-form">
-<label for="guest-name">Your name</label>
-<input id="guest-name" name="guestName" autocomplete="name" required maxlength="80" placeholder="Full name">
-<div class="dates">
-<div><label for="arrival">Check-in</label><input type="date" id="arrival" name="arrival" required></div>
-<div><label for="departure">Check-out</label><input type="date" id="departure" name="departure" required></div>
-</div>
-<label for="guests">Guests</label>
-<input id="guests" name="guests" type="number" inputmode="numeric" value="2" min="1" required>
-<label for="notes">Special requests <span>(optional)</span></label>
-<textarea id="notes" name="notes" maxlength="400" rows="3" placeholder="Anything the host should know?"></textarea>
-<button class="button dark" type="submit">Continue to WhatsApp</button>
-<p class="hint">Review the message and tap Send in WhatsApp.</p>
-</form>
-</section>
-</main>
-<footer><div class="wrap footer-inner"><a class="brand" href="#">Divine Stay<span>HOMESTAY</span></a><div class="footer-links"><a href="#location">Location</a><a href="https://wa.me/919606895609">Contact on WhatsApp</a></div></div></footer>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Sticky Header with Dark/White & Theme Options -->
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand" aria-label="Divine Stay Gokarna Home">
+        <span class="brand-emblem" aria-hidden="true">DS</span>
+        <span class="brand-wordmark">
+          <span class="brand-name">Divine Stay Gokarna</span>
+          <span class="brand-sub">GANGAVALI · KARNATAKA</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Main navigation">
+        <a href="#virtual-tour" class="nav-link">HD 360°</a>
+        <a href="#suites" class="nav-link">Suites</a>
+        <a href="#video-tour" class="nav-link">Video Tour</a>
+        <a href="#gokarna" class="nav-link">Famous Places</a>
+        <a href="#location" class="nav-link">Location</a>
+        <a href="#booking" class="btn btn-accent nav-cta">Reserve Stay</a>
+      </nav>
+
+      <div class="header-tools">
+        <!-- Quick Dark / White Switch -->
+        <button type="button" class="tool-pill" id="mode-toggle" aria-label="Switch between Dark and White theme" title="Toggle Dark / White theme">
+          <span class="mode-icon" id="mode-icon" aria-hidden="true">☀</span>
+          <span id="mode-label">White</span>
+        </button>
+
+        <!-- Theme Options Dropdown Trigger -->
+        <div class="theme-picker-wrap">
+          <button type="button" class="tool-pill tool-pill-themes" id="theme-menu-btn" aria-expanded="false" aria-controls="theme-popover">
+            <span class="swatch-dot" aria-hidden="true"></span>
+            <span>Themes</span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"></path>
+            </svg>
+          </button>
+
+          <div class="theme-popover" id="theme-popover" role="dialog" aria-label="Choose website theme">
+            <div class="theme-popover-head">
+              <strong>Theme Options</strong>
+              <span>Dark &amp; White Looks</span>
+            </div>
+
+            <div class="theme-group-label">Dark Themes</div>
+            <div class="theme-options-list">
+              <button type="button" class="theme-opt active" data-set-theme="dark-twilight" data-set-mode="dark">
+                <span class="opt-swatches"><i style="background:#07101f"></i><i style="background:#e8c67a"></i></span>
+                <span class="opt-meta"><strong>Arabian Twilight</strong><small>Midnight Sapphire &amp; Gold</small></span>
+              </button>
+              <button type="button" class="theme-opt" data-set-theme="dark-obsidian" data-set-mode="dark">
+                <span class="opt-swatches"><i style="background:#090a0d"></i><i style="background:#f0cb75"></i></span>
+                <span class="opt-meta"><strong>Obsidian Royal</strong><small>Carbon Black &amp; Gold</small></span>
+              </button>
+              <button type="button" class="theme-opt" data-set-theme="dark-emerald" data-set-mode="dark">
+                <span class="opt-swatches"><i style="background:#061812"></i><i style="background:#e7c275"></i></span>
+                <span class="opt-meta"><strong>Emerald Sanctuary</strong><small>Coastal Forest &amp; Brass</small></span>
+              </button>
+            </div>
+
+            <div class="theme-group-label">White / Light Themes</div>
+            <div class="theme-options-list">
+              <button type="button" class="theme-opt" data-set-theme="white-sapphire" data-set-mode="light">
+                <span class="opt-swatches"><i style="background:#ffffff;border:1px solid #cbd5e1"></i><i style="background:#0c2244"></i></span>
+                <span class="opt-meta"><strong>Coastal White</strong><small>Crisp White &amp; Ocean Navy</small></span>
+              </button>
+              <button type="button" class="theme-opt" data-set-theme="white-ivory" data-set-mode="light">
+                <span class="opt-swatches"><i style="background:#fcfaf4;border:1px solid #d6cfc0"></i><i style="background:#0e2922"></i></span>
+                <span class="opt-meta"><strong>Ivory Botanical</strong><small>Alabaster &amp; Emerald</small></span>
+              </button>
+              <button type="button" class="theme-opt" data-set-theme="white-laterite" data-set-mode="light">
+                <span class="opt-swatches"><i style="background:#fdfaf6;border:1px solid #dfd2c4"></i><i style="background:#a94f30"></i></span>
+                <span class="opt-meta"><strong>Sunlit Sandstone</strong><small>Pearl White &amp; Laterite</small></span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Grand Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-aura" aria-hidden="true"></div>
+
+      <div class="wrap hero-content">
+        <div class="hero-copy reveal">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>DIVINE STAY GOKARNA · GANGAVALI, KARNATAKA</span>
+          </div>
+          <h1 id="hero-title">
+            A serene coastal sanctuary <em>above the palms</em>
+          </h1>
+          <p class="hero-lead">
+            Welcome to <strong>Divine Stay Gokarna</strong>—air-conditioned suites, polished marble floors, attached hot-water bathrooms, and curved balconies overlooking coconut groves and red-tiled rooftops, minutes from Gokarna’s iconic beaches, temples, and waterfalls.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="#booking">
+              <span>Check Availability</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-glass" data-open-360="0">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <ellipse cx="12" cy="12" rx="9" ry="3.8"></ellipse>
+                <path d="M12 3v18"></path>
+              </svg>
+              <span>Explore HD 360° Tour (11 Views)</span>
+            </button>
+            <a class="btn btn-glass" href="#gokarna">
+              <span>14 Famous Places</span>
+            </a>
+          </div>
+
+          <div class="hero-chips" aria-label="Core property highlights">
+            <span>11 × 3K DSLR-Grade 360° Views</span>
+            <span>Split AC &amp; Fans</span>
+            <span>24×7 Hot Water Geyser</span>
+            <span>CCTV &amp; Power Backup</span>
+          </div>
+        </div>
+
+        <!-- Sanctuary Dossier Card -->
+        <aside class="hero-card reveal" aria-label="Property highlights">
+          <div class="hero-card-top">
+            <span class="hero-card-eyebrow">Divine Stay Gokarna</span>
+            <span class="status-pill"><span class="status-dot" aria-hidden="true"></span>Direct Host</span>
+          </div>
+          <div class="hero-card-row">
+            <span class="hero-card-label">Google Maps Pin</span>
+            <span class="hero-card-value">Divine Nest Home Stay</span>
+          </div>
+          <div class="hero-card-row">
+            <span class="hero-card-label">Virtual Tour</span>
+            <span class="hero-card-value">11 HD 360° Panoramas</span>
+          </div>
+          <div class="hero-card-row">
+            <span class="hero-card-label">Famous Spots</span>
+            <span class="hero-card-value">14 Beaches, Temples &amp; Falls</span>
+          </div>
+          <div class="hero-card-row">
+            <span class="hero-card-label">Reservations</span>
+            <span class="hero-card-value">WhatsApp +91 96068 95609</span>
+          </div>
+          <a class="hero-card-link" href="#location">
+            <span>14.5677° N, 74.3070° E</span>
+            <span>Address &amp; map &rarr;</span>
+          </a>
+        </aside>
+      </div>
+
+      <a href="#virtual-tour" class="scroll-cue" aria-label="Scroll to explore Divine Stay Gokarna">
+        <span class="scroll-line" aria-hidden="true"></span>
+        <span>Discover</span>
+      </a>
+    </section>
+
+    <!-- Metrics Bar -->
+    <div class="ribbon-bar" aria-label="Homestay highlights">
+      <div class="wrap ribbon-inner">
+        <div class="ribbon-item">
+          <strong>3K HD</strong>
+          <span>DSLR-Enhanced 360° Views (11 Spaces)</span>
+        </div>
+        <div class="ribbon-sep" aria-hidden="true"></div>
+        <div class="ribbon-item">
+          <strong>24×7</strong>
+          <span>Hot Water Geyser &amp; Inverter Backup</span>
+        </div>
+        <div class="ribbon-sep" aria-hidden="true"></div>
+        <div class="ribbon-item">
+          <strong>14</strong>
+          <span>Famous Gokarna Places Mapped</span>
+        </div>
+        <div class="ribbon-sep" aria-hidden="true"></div>
+        <div class="ribbon-item">
+          <strong>0%</strong>
+          <span>Middleman Fee · Book Direct</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 01 / 360° HD Virtual Sanctuary -->
+    <section class="section section-primary" id="virtual-tour" aria-labelledby="vt-title">
+      <div class="wrap">
+        <div class="section-head-split reveal">
+          <div class="section-head">
+            <span class="section-tag">01 / DSLR-Grade 360° Sanctuary</span>
+            <h2 id="vt-title">Step inside every space in ultra-crisp 360°</h2>
+            <p class="section-sub">
+              Inspect all <strong>11 remastered 3072×1536 HD panoramas</strong> of Divine Stay Gokarna with real-time WebGL DSLR clarity—drag smoothly to look around, scroll or pinch to zoom into marble veining, carved doors, and palm horizons.
+            </p>
+          </div>
+          <button type="button" class="btn btn-accent" id="inline-fullscreen-btn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+            </svg>
+            <span>Open Fullscreen 360°</span>
+          </button>
+        </div>
+
+        <!-- Embedded Live 360° Stage -->
+        <div class="pano-stage-shell reveal" aria-label="Interactive 360-degree panorama viewer">
+          <div class="pano-stage-topbar">
+            <div class="pano-stage-info">
+              <span class="pano-badge">3K DSLR 360°</span>
+              <h3 id="inline-pano-title">AC Double Room</h3>
+              <span class="pano-counter" id="inline-pano-counter">01 / 11</span>
+            </div>
+            <div class="pano-stage-controls">
+              <button type="button" class="stage-btn" id="inline-dslr-btn" aria-pressed="true" title="Toggle GPU DSLR clarity and tone enhancement">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path>
+                  <circle cx="12" cy="13" r="3"></circle>
+                </svg>
+                <span>DSLR Clarity</span>
+              </button>
+              <button type="button" class="stage-btn" id="inline-autorotate-btn" aria-pressed="true" title="Toggle auto-rotate">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path>
+                  <path d="M21 3v5h-5"></path>
+                </svg>
+                <span>Auto-Rotate</span>
+              </button>
+              <button type="button" class="stage-btn" id="inline-reset-btn" title="Reset camera view">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path>
+                </svg>
+                <span>Center</span>
+              </button>
+              <button type="button" class="stage-btn stage-btn-gold" id="inline-expand-btn" title="Expand fullscreen 360° tour">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"></path>
+                </svg>
+                <span>Fullscreen</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="pano-canvas-wrap" id="inline-pano-wrap">
+            <div id="inline-pano-canvas" class="pano-canvas"></div>
+            <div class="pano-loading" id="inline-pano-loading">Loading HD 360° sanctuary…</div>
+            <div class="pano-gesture-hint">Drag to look around · Scroll or pinch to zoom · Toggle DSLR Clarity above</div>
+            <button type="button" class="pano-arrow pano-prev" id="inline-prev-btn" aria-label="Previous 360° view">&#8249;</button>
+            <button type="button" class="pano-arrow pano-next" id="inline-next-btn" aria-label="Next 360° view">&#8250;</button>
+          </div>
+
+          <div class="pano-strip" id="inline-pano-strip" role="tablist" aria-label="Select 360° scene"></div>
+        </div>
+
+        <!-- Category Filter & All 11 Panoramic Space Cards -->
+        <div class="pano-gallery-header reveal">
+          <div>
+            <h3>All 11 Spaces in HD 360°</h3>
+            <p>Select any space to open it inside the fullscreen 360° tour.</p>
+          </div>
+          <div class="filter pano-filter" id="pano-filter" role="group" aria-label="Filter 360° spaces">
+            <button type="button" data-pano-cat="all" aria-pressed="true">All Views (11)</button>
+            <button type="button" data-pano-cat="rooms" aria-pressed="false">Suites &amp; Rooms (3)</button>
+            <button type="button" data-pano-cat="baths" aria-pressed="false">En-Suite Baths (3)</button>
+            <button type="button" data-pano-cat="balconies" aria-pressed="false">Balconies &amp; Views (3)</button>
+            <button type="button" data-pano-cat="entry" aria-pressed="false">Arrival &amp; Corridor (2)</button>
+          </div>
+        </div>
+
+        <div class="pano-grid" id="pano-grid">
+          <article class="pano-card reveal" data-pano-index="0" data-pano-cat="rooms">
+            <figure class="pano-thumb">
+              <img src="media/360/suite-double-ac.jpg" alt="HD 360 view of AC Double Room with folded towel swans, split AC, and indoor sit-out" loading="lazy">
+              <span class="tag-360">HD 360°</span>
+              <span class="pano-card-cat">Suite</span>
+            </figure>
+            <div class="pano-card-body">
+              <h4>AC Double Room</h4>
+              <p>Split AC, ceiling fan, marble floor, crisp white linens &amp; indoor coffee table seating.</p>
+            </div>
+          </article>
+
+          <article class="pano-card reveal" data-pano-index="1" data-pano-cat="rooms">
+            <figure class="pano-thumb">
+              <img src="media/360/suite-grand-balcony.jpg" alt="HD 360 view of Grand Balcony Suite with curved wall and sliding glass balcony doors" loading="lazy">
+              <span class="tag-360">HD 360°</span>
+              <span class="pano-card-cat">Grand Suite</span>
+            </figure>
+            <div class="pano-card-body">
+              <h4>Grand Balcony Suite</h4>
+              <p>Spacious suite with dual sliding glass balcony vistas, split AC, lounge seating &amp; Radha-Krishna art.</p>
+            </div>
+          </article>
+
+          <article class="pano-card reveal" data-pano-index="2" data-pano-cat="rooms">
+            <figure class="pano-thumb">
+              <img src="media/360/suite-double-wing.jpg" alt="HD 360 view of East Wing AC Double Room with sit-out chairs and window" loading="lazy">
+              <span class="tag-360">HD 360°</span>
+              <span class="pano-card-cat">Suite</span>
+            </figure>
+            <div class="pano-card-body">
+              <h4>AC Double Room — East Wing</h4>
+              <p>Airy sky-blue &amp; lavender palette, double bed, curtained window, indoor chairs &amp; attached bath.</p>
+            </div>
+          </article>
+
+          <article class="pano-card reveal" data-pano-index="3" data-pano-cat="entry">
+            <figure class="pano-thumb">
+              <img src="media/360/corridor-upper.jpg" alt="HD 360 view of Upper Corridor with carved wooden doors numbered 2 and 3" loading="lazy">
+              <span class="tag-360">HD 360°</span>
+              <span class="pano-card-cat">Corridor</span>
+            </figure>
+            <div class="pano-card-body">
+              <h4>Upper Corridor (Rooms 2 &amp; 3)</h4>
+              <p>Bright arched hallway with carved wooden room doors and polished marble flooring.</p>
+            </div>
+          </article>
+
+          <article class="pano-card reveal" data-pano-index="4" data-pano-cat="entry">
+            <figure class="pano-thumb">
+              <img src="media/360/entrance-palm-landing.jpg" alt="HD 360 view of Entrance Terrace and Palm Garden with CCTV and inverter backup" loading="lazy">
+              <span class="tag-360">HD 360°</span>
+              <span class="pano-card-cat">Arrival</span>
+            </figure>
+            <div class="pano-card-body">
+              <h4>Entrance Terrace &amp; Palm Garden</h4>
+              <p>Green turf staircase among coconut palms, Radha-Krishna welcome art, CCTV &amp; power backup.</p>
+            </div>
+          </article>
+
+          <article class="pano-card reveal" data-pano-index="5" data-pano-cat="baths">
+            <figure class="pano-thumb">
+              <img src="media/360/bathroom-ensuite-1.jpg" alt="HD 360 view of Attached En-Suite Bathroom I with geyser and shower" loading="lazy">
+              <span class="tag-360">HD 360°</span>
+              <span class="pano-card-cat">En-Suite</span>
+            </figure>
+            <div class="pano-card-body">
+              <h4>Attached En-Suite Bath I</h4>
+              <p>Spotless patterned-tile bathroom with 24×7 electric geyser, rain shower, western WC &amp; mirror.</p>
+            </div>
+          </article>
+
+          <article class="pano-card reveal" data-pano-index="6" data-pano-cat="baths">
+            <figure class="pano-thumb">
+              <img src="media/360/bathroom-ensuite-2.jpg" alt="HD 360 view of Attached En-Suite Bathroom II with electric geyser" loading="lazy">
+              <span class="tag-360">HD 360°</span>
+              <span class="pano-card-cat">En-Suite</span>
+            </figure>
+            <div class="pano-card-body">
+              <h4>Attached En-Suite Bath II</h4>
+              <p>Modern washbasin, vanity mirror, hot-water geyser, exhaust ventilation &amp; enclosed shower.</p>
+            </div>
+          </article>
+
+          <article class="pano-card reveal" data-pano-index="7" data-pano-cat="baths">
+            <figure class="pano-thumb">
+              <img src="media/360/bathroom-ensuite-3.jpg" alt="HD 360 view of Attached En-Suite Bathroom III with tiled walls and shower" loading="lazy">
+              <span class="tag-360">HD 360°</span>
+              <span class="pano-card-cat">En-Suite</span>
+            </figure>
+            <div class="pano-card-body">
+              <h4>Attached En-Suite Bath III</h4>
+              <p>Clean ceramic finishes, overhead shower, towel rail &amp; instant hot water after beach swims.</p>
+            </div>
+          </article>
+
+          <article class="pano-card reveal" data-pano-index="8" data-pano-cat="balconies">
+            <figure class="pano-thumb">
+              <img src="media/360/balcony-sitout.jpg" alt="HD 360 view of Private Balcony Sit-Out overlooking red-tiled coastal homes" loading="lazy">
+              <span class="tag-360">HD 360°</span>
+              <span class="pano-card-cat">Balcony</span>
+            </figure>
+            <div class="pano-card-body">
+              <h4>Private Balcony Sit-Out</h4>
+              <p>Curved marble veranda with table &amp; seating for morning filter coffee overlooking village rooftops.</p>
+            </div>
+          </article>
+
+          <article class="pano-card reveal" data-pano-index="9" data-pano-cat="balconies">
+            <figure class="pano-thumb">
+              <img src="media/360/balcony-village-view.jpg" alt="HD 360 view of Balcony Coastal Village View with reflective glass facade" loading="lazy">
+              <span class="tag-360">HD 360°</span>
+              <span class="pano-card-cat">Balcony</span>
+            </figure>
+            <div class="pano-card-body">
+              <h4>Balcony — Coastal Village View</h4>
+              <p>Reflective sliding glass terrace framing quiet laterite lanes, Mangalore tiles &amp; swaying palms.</p>
+            </div>
+          </article>
+
+          <article class="pano-card reveal" data-pano-index="10" data-pano-cat="balconies">
+            <figure class="pano-thumb">
+              <img src="media/360/balcony-palm-horizon.jpg" alt="HD 360 view of Balcony Palm Grove Horizon" loading="lazy">
+              <span class="tag-360">HD 360°</span>
+              <span class="pano-card-cat">Horizon</span>
+            </figure>
+            <div class="pano-card-body">
+              <h4>Balcony — Palm Grove Horizon</h4>
+              <p>Breezy upper overlook surrounded by tall coconut palms and serene Gangavali coastal skies.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Curated HD Editorial Stills -->
+        <div class="stills-block reveal">
+          <div class="stills-head">
+            <div>
+              <span class="section-tag">Editorial Stills</span>
+              <h3>Curated Architectural Photographs</h3>
+            </div>
+            <p>Click any photograph to open the high-resolution lightbox viewer.</p>
+          </div>
+          <div class="bento-gallery">
+            <article class="space-card reveal" data-lightbox-index="0">
+              <figure class="space-media">
+                <img src="media/guest-room.webp" alt="Guest room with a made bed and indoor seating" loading="lazy" width="1280" height="800">
+                <button type="button" class="zoom-badge" aria-label="Expand Guest Room photo">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m15 3 6 6M9 21l-6-6M21 3l-7 7M3 21l7-7"></path>
+                  </svg>
+                  <span>Expand</span>
+                </button>
+              </figure>
+              <div class="space-body">
+                <span class="space-num">STILL 01</span>
+                <h4>Air-Conditioned Guest Room</h4>
+              </div>
+            </article>
+
+            <article class="space-card reveal" data-lightbox-index="1">
+              <figure class="space-media">
+                <img src="media/balcony.webp" alt="Balcony with a chair and table facing the rooftops" loading="lazy" width="1280" height="800">
+                <button type="button" class="zoom-badge" aria-label="Expand Balcony photo">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m15 3 6 6M9 21l-6-6M21 3l-7 7M3 21l7-7"></path>
+                  </svg>
+                  <span>Expand</span>
+                </button>
+              </figure>
+              <div class="space-body">
+                <span class="space-num">STILL 02</span>
+                <h4>Balcony Seating</h4>
+              </div>
+            </article>
+
+            <article class="space-card reveal" data-lightbox-index="2">
+              <figure class="space-media">
+                <img src="media/bathroom.webp" alt="Tiled bathroom with mirror, sink and shower" loading="lazy" width="1280" height="800">
+                <button type="button" class="zoom-badge" aria-label="Expand Bathroom photo">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m15 3 6 6M9 21l-6-6M21 3l-7 7M3 21l7-7"></path>
+                  </svg>
+                  <span>Expand</span>
+                </button>
+              </figure>
+              <div class="space-body">
+                <span class="space-num">STILL 03</span>
+                <h4>Clean Tiled Bathroom</h4>
+              </div>
+            </article>
+
+            <article class="space-card reveal" data-lightbox-index="3">
+              <figure class="space-media">
+                <img src="media/view.webp" alt="View overlooking coconut palms and tiled rooftops near Gokarna" loading="lazy" width="1280" height="800">
+                <button type="button" class="zoom-badge" aria-label="Expand Canopy View photo">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m15 3 6 6M9 21l-6-6M21 3l-7 7M3 21l7-7"></path>
+                  </svg>
+                  <span>Expand</span>
+                </button>
+              </figure>
+              <div class="space-body">
+                <span class="space-num">STILL 04</span>
+                <h4>Coastal Canopy Horizon</h4>
+              </div>
+            </article>
+
+            <article class="space-card reveal" data-lightbox-index="4">
+              <figure class="space-media">
+                <img src="media/landing.webp" alt="Palm trees beside the homestay entrance landing" loading="lazy" width="1280" height="800">
+                <button type="button" class="zoom-badge" aria-label="Expand Entrance Landing photo">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m15 3 6 6M9 21l-6-6M21 3l-7 7M3 21l7-7"></path>
+                  </svg>
+                  <span>Expand</span>
+                </button>
+              </figure>
+              <div class="space-body">
+                <span class="space-num">STILL 05</span>
+                <h4>Palm-Lined Entrance Landing</h4>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Suites & Verified Amenities -->
+    <section class="section section-secondary" id="suites" aria-labelledby="suites-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="section-tag">02 / Accommodations &amp; Comforts</span>
+          <h2 id="suites-title">Designed for solo travelers, couples &amp; family stays</h2>
+          <p class="section-sub">
+            Choose an air-conditioned double room, our panoramic balcony suite, or reserve multiple adjacent rooms along the quiet upper corridor at Divine Stay Gokarna.
+          </p>
+        </div>
+
+        <div class="suite-tiers">
+          <article class="tier-card reveal">
+            <div class="tier-media">
+              <img src="media/360/suite-double-ac.jpg" alt="AC Double Room interior" loading="lazy">
+              <span class="tier-badge">Most Popular</span>
+            </div>
+            <div class="tier-body">
+              <span class="space-num">OPTION 01</span>
+              <h3>AC Double Room</h3>
+              <p>Peaceful air-conditioned double room with marble flooring, indoor coffee-table seating, fresh linens, and a private attached geyser bathroom.</p>
+              <ul class="tier-list">
+                <li>Split AC + Ceiling Fan</li>
+                <li>Double Bed with Fresh Linens &amp; Towels</li>
+                <li>Indoor Sit-Out Chairs &amp; Table</li>
+                <li>Attached Bathroom with 24×7 Geyser</li>
+              </ul>
+              <div class="tier-footer">
+                <span class="tier-rate">Rates confirmed direct on WhatsApp</span>
+                <div class="tier-actions">
+                  <button type="button" class="btn btn-outline btn-sm" data-open-360="0">View 360°</button>
+                  <button type="button" class="btn btn-solid btn-sm" data-select-room="AC Double Room" data-select-rooms="1">Inquire</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="tier-card tier-card-featured reveal">
+            <div class="tier-media">
+              <img src="media/360/suite-grand-balcony.jpg" alt="Grand Balcony Suite interior" loading="lazy">
+              <span class="tier-badge tier-badge-gold">Panoramic Suite</span>
+            </div>
+            <div class="tier-body">
+              <span class="space-num">OPTION 02</span>
+              <h3>Grand Balcony Suite</h3>
+              <p>Expansive curved suite featuring floor-to-ceiling sliding glass balcony doors, sunlit sit-out terrace access, split AC, and serene palm views.</p>
+              <ul class="tier-list">
+                <li>Direct Sliding Glass Balcony Access</li>
+                <li>Curved Sit-Out Veranda &amp; Seating</li>
+                <li>Split AC, Fan &amp; Marble Flooring</li>
+                <li>Attached Geyser Bath &amp; Mirror Vanity</li>
+              </ul>
+              <div class="tier-footer">
+                <span class="tier-rate">Rates confirmed direct on WhatsApp</span>
+                <div class="tier-actions">
+                  <button type="button" class="btn btn-outline btn-sm" data-open-360="1">View 360°</button>
+                  <button type="button" class="btn btn-accent btn-sm" data-select-room="Grand Balcony Suite" data-select-rooms="1">Inquire</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="tier-card reveal">
+            <div class="tier-media">
+              <img src="media/360/corridor-upper.jpg" alt="Upper corridor connecting multiple guest rooms" loading="lazy">
+              <span class="tier-badge">Families &amp; Groups</span>
+            </div>
+            <div class="tier-body">
+              <span class="space-num">OPTION 03</span>
+              <h3>Multi-Room Group Stay</h3>
+              <p>Reserve 2 to 4+ adjacent rooms along our quiet upper corridor—ideal for families visiting Mahabaleshwar Temple or friends exploring Gokarna’s coves.</p>
+              <ul class="tier-list">
+                <li>Adjacent Rooms Along Private Corridor</li>
+                <li>Shared Upper Terrace &amp; Balcony Seating</li>
+                <li>CCTV Secured &amp; Inverter Power Backup</li>
+                <li>Flexible Check-In via Direct Host</li>
+              </ul>
+              <div class="tier-footer">
+                <span class="tier-rate">Custom group quote on WhatsApp</span>
+                <div class="tier-actions">
+                  <button type="button" class="btn btn-outline btn-sm" data-open-360="3">Corridor 360°</button>
+                  <button type="button" class="btn btn-solid btn-sm" data-select-room="Any Available" data-select-rooms="2">Inquire Group</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Full Verified Amenities Grid -->
+        <div class="amenities-panel reveal">
+          <div class="amenities-panel-head">
+            <h3>Every Stay Includes</h3>
+            <p>Verified comforts across Divine Stay Gokarna’s rooms, balconies, and landing.</p>
+          </div>
+          <div class="amenity-grid">
+            <div class="amenity-card">
+              <span class="amenity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93 4.93 19.07"></path></svg>
+              </span>
+              <div>
+                <strong>Split Air Conditioning</strong>
+                <p>Cool rooms paired with high-speed ceiling fans for humid coastal afternoons.</p>
+              </div>
+            </div>
+            <div class="amenity-card">
+              <span class="amenity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.68 3 4 3.68 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"></path><line x1="2" x2="22" y1="12" y2="12"></line></svg>
+              </span>
+              <div>
+                <strong>24×7 Hot Water Geyser</strong>
+                <p>Dedicated electric water heaters and rain showers in clean tiled bathrooms.</p>
+              </div>
+            </div>
+            <div class="amenity-card">
+              <span class="amenity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 20V9l7-5 7 5v11M9 20v-5h6v5"></path></svg>
+              </span>
+              <div>
+                <strong>Curved Palm Balconies</strong>
+                <p>Breezy sit-out verandas facing coconut groves and Gangavali tiled roofs.</p>
+              </div>
+            </div>
+            <div class="amenity-card">
+              <span class="amenity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path></svg>
+              </span>
+              <div>
+                <strong>CCTV Security</strong>
+                <p>Monitored exterior landing and safe, family-friendly residential neighbourhood.</p>
+              </div>
+            </div>
+            <div class="amenity-card">
+              <span class="amenity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+              </span>
+              <div>
+                <strong>Inverter Power Backup</strong>
+                <p>On-site battery inverter system so fans and lighting stay reliable.</p>
+              </div>
+            </div>
+            <div class="amenity-card">
+              <span class="amenity-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h20M2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6M6 12V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v5"></path></svg>
+              </span>
+              <div>
+                <strong>Fresh Linens &amp; Towels</strong>
+                <p>Crisp freshly made beds, folded bath towels, and indoor sit-out furniture.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Video Tour Cinema Section -->
+    <section class="tour-section section section-cinema" id="video-tour" aria-labelledby="tour-title">
+      <div class="tour-glow" aria-hidden="true"></div>
+      <div class="wrap tour-grid">
+        <div class="tour-copy reveal">
+          <span class="section-tag">03 / Guided Walkthrough</span>
+          <h2 id="tour-title">Take a walk inside Divine Stay Gokarna</h2>
+          <p class="tour-lead">
+            Follow the guided video walkthrough from the palm-lined entrance landing through the guest rooms and out onto the sunlit balcony.
+          </p>
+
+          <ol class="tour-chapters">
+            <li>
+              <span class="chapter-idx">01</span>
+              <div>
+                <strong>Entrance Landing</strong>
+                <p>Arrive beside swaying palms into a calm residential setting in Gangavali.</p>
+              </div>
+            </li>
+            <li>
+              <span class="chapter-idx">02</span>
+              <div>
+                <strong>Guest Suites &amp; En-Suite Bath</strong>
+                <p>See the room layout, bedding, seating, and tiled bathroom firsthand.</p>
+              </div>
+            </li>
+            <li>
+              <span class="chapter-idx">03</span>
+              <div>
+                <strong>Balcony Overlook</strong>
+                <p>Step out to view the rooftops and coastal coconut greenery.</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="tour-actions">
+            <a href="#booking" class="btn btn-accent">Reserve Your Dates</a>
+            <button type="button" class="btn btn-glass" data-open-360="4">Explore Entry in 360°</button>
+          </div>
+        </div>
+
+        <div class="tour-frame reveal">
+          <div class="phone-bezel">
+            <video controls playsinline preload="metadata" poster="media/landing.webp" aria-label="Divine Stay Gokarna video tour with room labels and instrumental music">
+              <source src="media/tour.mp4" type="video/mp4">
+              <a href="media/tour.mp4">Download the video tour</a>
+            </video>
+          </div>
+          <p class="tour-caption">Recorded walkthrough · Tap play with audio</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Famous Places in Gokarna & Coastal Uttara Kannada -->
+    <section class="guide-section section section-primary" id="gokarna" aria-labelledby="guide-title">
+      <div class="wrap">
+        <div class="guide-header reveal">
+          <div>
+            <span class="section-tag">04 / Famous Places in Gokarna</span>
+            <h2 id="guide-title">Explore Gokarna’s iconic beaches, temples &amp; wonders</h2>
+            <p class="section-sub">
+              Discover 14 celebrated destinations around Divine Stay Gokarna—from golden crescent coves and ancient Shiva shrines to sacred temple tanks, misty waterfalls, forts, and forest limestone caves.
+            </p>
+          </div>
+
+          <div class="filter" role="group" aria-label="Filter Gokarna places">
+            <button type="button" data-filter="all" aria-pressed="true">All Places (14)</button>
+            <button type="button" data-filter="beaches" aria-pressed="false">Beaches (6)</button>
+            <button type="button" data-filter="temples" aria-pressed="false">Temples &amp; Sacred (4)</button>
+            <button type="button" data-filter="nature" aria-pressed="false">Caves, Forts &amp; Falls (4)</button>
+          </div>
+        </div>
+
+        <div class="place-grid">
+          <!-- Beaches (6) -->
+          <article class="place reveal" data-kind="beaches">
+            <div class="place-top">
+              <span class="kind kind-beach">Beach</span>
+              <span class="distance-pill">~2.8 km pin · ~12 km road</span>
+            </div>
+            <h3>Gokarna Main Beach</h3>
+            <p>The expansive town shore resting beside Gokarna’s historic temple quarter—beloved for morning walks and sunset skies.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Gokarna+Main+Beach" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+
+          <article class="place reveal" data-kind="beaches">
+            <div class="place-top">
+              <span class="kind kind-beach">Beach</span>
+              <span class="distance-pill">~4.8 km pin · ~14 km road</span>
+            </div>
+            <h3>Kudle Beach</h3>
+            <p>A broad crescent of golden sand lined with coastal cafés, yoga shalas, and panoramic Arabian Sea sunsets.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Kudle+Beach+Gokarna" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+
+          <article class="place reveal" data-kind="beaches">
+            <div class="place-top">
+              <span class="kind kind-beach">Beach</span>
+              <span class="distance-pill">~5.5 km pin · ~16 km road</span>
+            </div>
+            <h3>Om Beach</h3>
+            <p>Two sweeping coves naturally curve into the auspicious Om symbol along the coast—famous for water sports and cliffside views.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Om+Beach+Gokarna" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+
+          <article class="place reveal" data-kind="beaches">
+            <div class="place-top">
+              <span class="kind kind-beach">Beach</span>
+              <span class="distance-pill">~2.2 km trail from Om</span>
+            </div>
+            <h3>Half Moon Beach</h3>
+            <p>An intimate, unspoiled cove reached via a scenic coastal ridge trail from Om Beach or by local boat.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Half+Moon+Beach+Gokarna" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+
+          <article class="place reveal" data-kind="beaches">
+            <div class="place-top">
+              <span class="kind kind-beach">Beach</span>
+              <span class="distance-pill">~6.4 km pin · ~19 km</span>
+            </div>
+            <h3>Paradise Beach</h3>
+            <p>Gokarna’s secluded southern cove—reached on foot via the coastal forest trail from Belekan or by boat ride.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Paradise+Beach+Gokarna" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+
+          <article class="place reveal" data-kind="beaches">
+            <div class="place-top">
+              <span class="kind kind-beach">Beach</span>
+              <span class="distance-pill">~18 km road</span>
+            </div>
+            <h3>Belekan Beach</h3>
+            <p>A tranquil, palm-fringed fisherman bay serving as the scenic coastal gateway and boat landing for Paradise Beach.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Belekan+Beach+Gokarna" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+
+          <!-- Temples & Sacred (4) -->
+          <article class="place reveal" data-kind="temples">
+            <div class="place-top">
+              <span class="kind kind-temple">Temple &amp; Sacred</span>
+              <span class="distance-pill">~2.9 km pin · ~12 km road</span>
+            </div>
+            <h3>Mahabaleshwar Temple</h3>
+            <p>Ancient, revered 4th-century Shiva shrine housing the sacred Atmalinga, right near Gokarna’s Main Beach and bazaar lanes.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Mahabaleshwar+Temple+Gokarna" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+
+          <article class="place reveal" data-kind="temples">
+            <div class="place-top">
+              <span class="kind kind-temple">Temple &amp; Sacred</span>
+              <span class="distance-pill">~2.9 km pin · ~12 km road</span>
+            </div>
+            <h3>Mahaganapati Temple</h3>
+            <p>Historic temple dedicated to Lord Ganesha beside Mahabaleshwar Temple, traditionally visited first for darshan.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Mahaganapati+Temple+Gokarna" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+
+          <article class="place reveal" data-kind="temples">
+            <div class="place-top">
+              <span class="kind kind-temple">Temple &amp; Sacred</span>
+              <span class="distance-pill">~12 km road</span>
+            </div>
+            <h3>Koti Tirtha</h3>
+            <p>A sacred, serene stone-stepped water tank encircled by vibrant coastal shrines—a cultural landmark in old Gokarna.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Koti+Tirtha+Gokarna" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+
+          <article class="place reveal" data-kind="temples">
+            <div class="place-top">
+              <span class="kind kind-temple">Temple &amp; Sacred</span>
+              <span class="distance-pill">~11.5 km road</span>
+            </div>
+            <h3>Bhadrakali Temple</h3>
+            <p>Prominent ancient shrine dedicated to Goddess Bhadrakali, revered as the guardian deity of Gokarna town.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Bhadrakali+Temple+Gokarna" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+
+          <!-- Caves, Forts & Falls (4) -->
+          <article class="place reveal" data-kind="nature">
+            <div class="place-top">
+              <span class="kind kind-nature">Cave &amp; Trail</span>
+              <span class="distance-pill">~14 km road</span>
+            </div>
+            <h3>Shiva Cave (Gogarbha Cave)</h3>
+            <p>A mystical natural hillside cave shrine near Kudle Beach road housing a Shivalinga amidst coastal boulders.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Shiva+Cave+Gokarna" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+
+          <article class="place reveal" data-kind="nature">
+            <div class="place-top">
+              <span class="kind kind-nature">Heritage Fort</span>
+              <span class="distance-pill">~14.8 km pin · ~30 km road</span>
+            </div>
+            <h3>Mirjan Fort</h3>
+            <p>16th-century laterite fort along the Aghanashini river with mossy stone bastions, courtyards, and lush greenery.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Mirjan+Fort" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+
+          <article class="place reveal" data-kind="nature">
+            <div class="place-top">
+              <span class="kind kind-nature">Waterfall</span>
+              <span class="distance-pill">~42 km road</span>
+            </div>
+            <h3>Vibhooti Falls</h3>
+            <p>A refreshing multi-tiered waterfall tucked inside the Western Ghats forest near Yana—ideal for a scenic half-day trip.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Vibhooti+Falls+Karnataka" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+
+          <article class="place reveal" data-kind="nature">
+            <div class="place-top">
+              <span class="kind kind-nature">Forest Caves</span>
+              <span class="distance-pill">~45–50 km road</span>
+            </div>
+            <h3>Yana Caves</h3>
+            <p>Dramatic black crystalline limestone rock spires and cave shrine rising inside the Sahyadri forest canopy.</p>
+            <a class="place-link" href="https://www.google.com/maps/dir/?api=1&amp;origin=14.5677439%2C74.3069902&amp;destination=Yana+Rocks+Karnataka" target="_blank" rel="noopener noreferrer">
+              <span>Get directions</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+          </article>
+        </div>
+
+        <!-- Suggested Gokarna Day Itineraries -->
+        <div class="itinerary-box reveal">
+          <div class="itinerary-head">
+            <div>
+              <span class="section-tag">Suggested Itineraries</span>
+              <h3>Plan Your Gokarna Days</h3>
+            </div>
+            <div class="itinerary-tabs" role="tablist" aria-label="Day itinerary ideas">
+              <button type="button" class="it-tab active" data-itinerary="coves" aria-selected="true">5-Beach Coastline</button>
+              <button type="button" class="it-tab" data-itinerary="temple" aria-selected="false">Temples &amp; Koti Tirtha</button>
+              <button type="button" class="it-tab" data-itinerary="heritage" aria-selected="false">Fort, Falls &amp; Yana</button>
+            </div>
+          </div>
+          <div class="itinerary-panels">
+            <div class="it-panel active" data-itinerary-panel="coves">
+              <div class="it-step"><span>Morning</span><strong>Belekan to Paradise &amp; Half Moon</strong><p>Start early on the coastal trail or take a boat from Belekan into secluded Paradise Beach and Half Moon Beach.</p></div>
+              <div class="it-step"><span>Afternoon</span><strong>Om Beach &amp; Shiva Cave</strong><p>Enjoy lunch overlooking Om Beach’s twin bays and explore nearby Shiva Cave along the Kudle ridge.</p></div>
+              <div class="it-step"><span>Sunset</span><strong>Kudle Beach Golden Hour</strong><p>Catch sunset on Kudle’s crescent shore before returning to your cool AC suite at Divine Stay Gokarna.</p></div>
+            </div>
+            <div class="it-panel" data-itinerary-panel="temple">
+              <div class="it-step"><span>Early Morning</span><strong>Bhadrakali, Mahaganapati &amp; Mahabaleshwar</strong><p>Visit Bhadrakali Temple and begin sacred darshan at Mahaganapati followed by the Mahabaleshwar Atmalinga shrine.</p></div>
+              <div class="it-step"><span>Midday</span><strong>Koti Tirtha &amp; Main Beach</strong><p>Walk around the peaceful stone steps of Koti Tirtha tank and stroll onto Gokarna Main Beach.</p></div>
+              <div class="it-step"><span>Evening</span><strong>Balcony Breeze in Gangavali</strong><p>Unwind on Divine Stay Gokarna’s quiet palm-lined balcony away from town bustle.</p></div>
+            </div>
+            <div class="it-panel" data-itinerary-panel="heritage">
+              <div class="it-step"><span>Morning</span><strong>Mirjan Fort</strong><p>Explore the 16th-century laterite bastions and mossy courtyards along the Aghanashini river near Kumta.</p></div>
+              <div class="it-step"><span>Afternoon</span><strong>Vibhooti Falls &amp; Yana Caves</strong><p>Cool off beside Vibhooti Falls and continue into the Sahyadri hills to see Yana’s soaring black limestone spires.</p></div>
+              <div class="it-step"><span>Night</span><strong>Restful AC Comfort</strong><p>Freshen up with 24×7 hot water and recharge under cool air-conditioning back at Divine Stay Gokarna.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="guide-footnotes reveal">
+          <p class="distance-note">
+            “Pin” distances are approximate straight-line distances from the homestay pin; “road” distances reflect approximate driving routes from Gangavali/Gokarna. Tap any card for live Google Maps directions.
+          </p>
+          <p class="sources">
+            Official guides:
+            <a href="https://karnatakatourism.org/en/destinations/gokarna/" target="_blank" rel="noopener noreferrer">Karnataka Tourism</a>
+            ·
+            <a href="https://uttarakannada.nic.in/en/tourist-place/gokarna/" target="_blank" rel="noopener noreferrer">Uttara Kannada District Guide</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Location & Arrival -->
+    <section class="section section-secondary" id="location" aria-labelledby="location-title">
+      <div class="wrap location-card reveal">
+        <div class="location-copy">
+          <span class="section-tag">05 / Arrival &amp; Coordinates</span>
+          <h2 id="location-title">Find Divine Stay Gokarna</h2>
+          <p class="location-lead">
+            Dubbanashashi Rd, Dubbansasi, Bhavikodla,<br>
+            Gangavali–Gokarna, Uttara Kannada, Karnataka 581319
+          </p>
+          <div class="pin-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Search <strong>Divine Nest Home Stay</strong> on Google Maps.</span>
+          </div>
+
+          <div class="coords-row">
+            <span class="coords-text" id="coords-value">14.5677439° N, 74.3069902° E</span>
+            <button type="button" class="copy-chip" id="copy-coords-btn">Copy GPS</button>
+          </div>
+
+          <div class="location-actions">
+            <a class="btn btn-solid" href="https://maps.app.goo.gl/VEz881x2S3jitKN29?g_st=aw" target="_blank" rel="noopener noreferrer">
+              <span>Open in Google Maps</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+            </a>
+            <button type="button" class="btn btn-outline" data-open-360="4">View Entrance 360°</button>
+          </div>
+        </div>
+
+        <div class="location-visuals">
+          <figure class="location-media" data-lightbox-index="4">
+            <img src="media/landing.webp" alt="Palm trees beside Divine Stay Gokarna entrance landing" width="1280" height="800" loading="lazy">
+            <figcaption>Entrance landing framed by coastal palms · Tap to expand</figcaption>
+          </figure>
+          <div class="map-embed-wrap">
+            <iframe
+              title="Map showing Divine Stay Gokarna in Gangavali near Gokarna"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=14.5677439,74.3069902&z=14&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Guest Questions & Guidelines -->
+    <section class="section section-secondary faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div class="faq-intro reveal">
+          <span class="section-tag">06 / Good to Know</span>
+          <h2 id="faq-title">Helpful answers before your trip</h2>
+          <p class="section-sub">
+            Everything stays simple and personal—confirm arrival timings, multi-room availability, and Gokarna travel tips straight with your host.
+          </p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>How does direct WhatsApp booking work?</summary>
+            <p>Fill out your dates, room preference, and guest count in the form below. Clicking <strong>Continue to WhatsApp</strong> prepares a neat summary addressed to <strong>+91 96068 95609</strong>—you’ll receive live availability, rates, and confirmation directly from Divine Stay Gokarna with zero platform commission.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Are rooms air-conditioned with attached hot-water bathrooms?</summary>
+            <p>Yes. Guest rooms feature split air-conditioning, ceiling fans, marble floors, indoor sit-out seating, and clean attached tiled bathrooms equipped with 24×7 electric hot-water geysers.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can families or groups book multiple rooms together?</summary>
+            <p>Yes! You can request 1, 2, 3, or 4+ rooms in a single WhatsApp inquiry. Rooms sit along a bright, quiet upper corridor with access to breezy palm-view balconies.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do we find Divine Stay Gokarna on arrival?</summary>
+            <p>Navigate to <strong>Divine Nest Home Stay</strong> on Google Maps (Dubbanashashi Rd, Dubbansasi, Bhavikodla, Gangavali–Gokarna, Karnataka 581319) or message the host on WhatsApp for live arrival guidance.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / Direct WhatsApp Booking Concierge -->
+    <section class="section booking-section section-primary" id="booking" aria-labelledby="booking-title">
+      <div class="wrap booking-grid">
+        <div class="booking-copy reveal">
+          <span class="section-tag">07 / Direct Reservations</span>
+          <h2 id="booking-title">Book Divine Stay Gokarna</h2>
+          <p class="section-sub">
+            Share your preferred dates, room count, and room style directly with the host on WhatsApp. You’ll receive availability, current rates, and instant booking confirmation straight from the property.
+          </p>
+
+          <div class="host-contact-card">
+            <div class="host-badge">Direct Host Line · Gangavali, Gokarna</div>
+            <div class="host-links-stack">
+              <a class="host-phone" href="https://wa.me/919606895609" target="_blank" rel="noopener noreferrer">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"></path>
+                </svg>
+                <span>WhatsApp +91 96068 95609</span>
+              </a>
+              <a class="host-tel" href="tel:+919606895609">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"></path>
+                </svg>
+                <span>Call Host Directly</span>
+              </a>
+            </div>
+            <p>No platform commissions or middleman fees—speak directly with your host in Gangavali–Gokarna.</p>
+          </div>
+
+          <div class="booking-steps">
+            <div class="step-item"><span>1</span> Select your dates, guests, room count &amp; preferred room style.</div>
+            <div class="step-item"><span>2</span> Review your formatted WhatsApp inquiry live on the right.</div>
+            <div class="step-item"><span>3</span> Tap Send in WhatsApp to confirm availability &amp; direct rates.</div>
+          </div>
+        </div>
+
+        <form id="booking-form" class="booking-form reveal">
+          <div class="form-head">
+            <h3>Request Availability</h3>
+            <span class="nights-pill" id="nights-pill" hidden>1 night</span>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="guest-name">Your name</label>
+              <input id="guest-name" name="guestName" autocomplete="name" required maxlength="80" placeholder="Full name">
+            </div>
+            <div class="field">
+              <label for="guest-phone">Phone / WhatsApp <span>(optional)</span></label>
+              <input id="guest-phone" name="guestPhone" type="tel" autocomplete="tel" maxlength="25" placeholder="+91 …">
+            </div>
+          </div>
+
+          <div class="dates">
+            <div class="field">
+              <label for="arrival">Check-in</label>
+              <input type="date" id="arrival" name="arrival" required>
+            </div>
+            <div class="field">
+              <label for="departure">Check-out</label>
+              <input type="date" id="departure" name="departure" required>
+            </div>
+          </div>
+
+          <div class="field-row field-row-3">
+            <div class="field">
+              <label for="guests">Guests</label>
+              <div class="guest-stepper">
+                <button type="button" class="stepper-btn" id="guests-dec" aria-label="Decrease guests">&minus;</button>
+                <input id="guests" name="guests" type="number" inputmode="numeric" value="2" min="1" required>
+                <button type="button" class="stepper-btn" id="guests-inc" aria-label="Increase guests">+</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="rooms-count">Rooms</label>
+              <select id="rooms-count" name="roomsCount">
+                <option value="1" selected>1 Room</option>
+                <option value="2">2 Rooms</option>
+                <option value="3">3 Rooms</option>
+                <option value="4+">4+ Rooms</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="room-type">Room style</label>
+              <select id="room-type" name="roomType">
+                <option value="AC Double Room" selected>AC Double Room</option>
+                <option value="Grand Balcony Suite">Grand Balcony Suite</option>
+                <option value="Any Available">Any Available</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="notes">Special requests <span>(optional)</span></label>
+            <textarea id="notes" name="notes" maxlength="400" rows="3" placeholder="Estimated arrival time, extra bedding, travel questions..."></textarea>
+          </div>
+
+          <div class="message-preview" id="message-preview" aria-live="polite">
+            <span class="preview-label">Live WhatsApp message preview</span>
+            <p id="preview-text">Fill in your name and dates to preview your WhatsApp inquiry.</p>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-solid btn-full" type="submit">
+              <span>Continue to WhatsApp</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </button>
+            <button class="btn btn-outline" type="button" id="copy-inquiry-btn">Copy Inquiry</button>
+          </div>
+          <p class="hint">Opens WhatsApp with your details pre-filled—just tap Send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-emblem" aria-hidden="true">DS</span>
+          <span class="brand-wordmark">
+            <span class="brand-name">Divine Stay Gokarna</span>
+            <span class="brand-sub">GANGAVALI · KARNATAKA</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Dubbanashashi Rd, Dubbansasi, Bhavikodla, Gangavali–Gokarna, Karnataka 581319</p>
+        <p class="footer-copy">&copy; <span id="footer-year">2026</span> Divine Stay Gokarna · Pin: Divine Nest Home Stay</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#virtual-tour">HD 360° Tour</a>
+        <a href="#suites">Suites</a>
+        <a href="#video-tour">Video Tour</a>
+        <a href="#gokarna">Famous Places</a>
+        <a href="#location">Location</a>
+        <a href="tel:+919606895609">+91 96068 95609</a>
+        <a href="https://wa.me/919606895609" target="_blank" rel="noopener noreferrer">WhatsApp Host</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Concierge Dock -->
+  <div class="floating-dock" aria-label="Quick actions">
+    <button type="button" class="dock-btn dock-360" data-open-360="0" aria-label="Open 360 degree virtual tour">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"></circle>
+        <ellipse cx="12" cy="12" rx="9" ry="3.8"></ellipse>
+      </svg>
+      <span>HD 360°</span>
+    </button>
+    <a class="dock-btn dock-wa" href="https://wa.me/919606895609?text=Hello%20Divine%20Stay%20Gokarna%2C%20I%27d%20like%20to%20know%20about%20room%20availability." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"></path>
+      </svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Fullscreen 360° Virtual Tour Modal -->
+  <div class="viewer360" id="viewer360" aria-hidden="true" role="dialog" aria-modal="true" aria-label="360 degree virtual tour">
+    <div id="modal-pano-canvas" class="viewer360-canvas"></div>
+    <div class="viewer360-topbar">
+      <div class="viewer360-title-wrap">
+        <span class="pano-badge">3K DSLR 360°</span>
+        <strong id="modal-pano-title">AC Double Room</strong>
+        <span class="viewer360-count" id="modal-pano-count">1 / 11</span>
+      </div>
+      <div class="viewer360-actions">
+        <button type="button" class="stage-btn" id="modal-dslr-btn" aria-pressed="true">DSLR Clarity</button>
+        <button type="button" class="stage-btn" id="modal-autorotate-btn" aria-pressed="true">Auto-Rotate</button>
+        <button type="button" class="stage-btn" id="modal-reset-btn">Center</button>
+        <button type="button" class="viewer360-close" id="modal-pano-close" aria-label="Close 360° tour">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path><path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="viewer360-loading" id="modal-pano-loading">Loading HD 360° view…</div>
+    <button type="button" class="viewer360-nav viewer360-prev" id="modal-pano-prev" aria-label="Previous 360° scene">&#8249;</button>
+    <button type="button" class="viewer360-nav viewer360-next" id="modal-pano-next" aria-label="Next 360° scene">&#8250;</button>
+
+    <div class="viewer360-bottom">
+      <div class="viewer360-hint">Drag to look around · Scroll or pinch to zoom · Arrow keys to switch spaces</div>
+      <div class="viewer360-strip" id="modal-pano-strip" role="tablist" aria-label="Switch 360° scene"></div>
+    </div>
+  </div>
+
+  <!-- HD Still Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo gallery viewer">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo viewer">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M18 6 6 18"></path>
+        <path d="m6 6 12 12"></path>
+      </svg>
+    </button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m15 18-6-6 6-6"></path>
+      </svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m9 18 6-6-6-6"></path>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
