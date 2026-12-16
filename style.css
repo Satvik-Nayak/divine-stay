@@ -1870,6 +1870,61 @@ html[data-mode="dark"] .it-step span { color: var(--accent); }
 
 .review-note { margin-top: 0.65rem; }
 
+.review-form-panel,
+.booking-options {
+  margin-top: 2rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.review-form-panel h3,
+.booking-options h3 {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  color: var(--ink);
+}
+
+.review-form-frame {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: 660px;
+  margin: 1rem 0 0.75rem;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: #fff;
+}
+
+.review-form-fallback,
+.booking-rate-link a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.booking-rate-link { margin-top: 0.8rem; }
+
+.booking-options p {
+  max-width: 66ch;
+  margin-top: 0.5rem;
+  color: var(--ink-soft);
+}
+
+.booking-options-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.booking-options-actions .btn {
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}
+
 /* =========================================================
    05 / Location Card & Embedded Map
    ========================================================= */
