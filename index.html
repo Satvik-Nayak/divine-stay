@@ -9,9 +9,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=room-rates">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
-  <script src="booking.js" defer></script>
+  <script src="booking.js?v=room-rates" defer></script>
   <script src="reviews.js" defer></script>
 </head>
 <body>
@@ -33,7 +33,7 @@
 
       <nav class="nav-menu" id="nav-menu" aria-label="Main navigation">
         <a href="#virtual-tour" class="nav-link">HD 360°</a>
-        <a href="#suites" class="nav-link">Suites</a>
+        <a href="#suites" class="nav-link">Rooms &amp; Rates</a>
         <a href="#video-tour" class="nav-link">Video Tour</a>
         <a href="#gokarna" class="nav-link">Famous Places</a>
         <a href="#location" class="nav-link">Location</a>
@@ -175,7 +175,7 @@
           </div>
           <div class="hero-card-row">
             <span class="hero-card-label">Reservations</span>
-            <span class="hero-card-value">WhatsApp +91 96068 95609</span>
+            <span class="hero-card-value">WhatsApp +91 76203 17229</span>
           </div>
           <a class="hero-card-link" href="#location">
             <span>14.5677° N, 74.3070° E</span>
@@ -534,9 +534,26 @@
           <span class="section-tag">02 / Accommodations &amp; Comforts</span>
           <h2 id="suites-title">Designed for solo travelers, couples &amp; family stays</h2>
           <p class="section-sub">
-            Choose an air-conditioned double room, our panoramic balcony suite, or reserve multiple adjacent rooms along the quiet upper corridor at Divine Stay Gokarna.
+            Choose from Rooms 1–5 at Divine Stay Gokarna. Each room sleeps 2 guests, with space for a third on a complimentary single mattress.
           </p>
         </div>
+
+        <section class="booking-options direct-rates" id="direct-rates" aria-labelledby="direct-rates-title">
+          <h3 id="direct-rates-title">Direct Rates for Rooms 1–5</h3>
+          <p>Prices are per room, per night. No taxes are currently added to direct bookings.</p>
+          <dl class="rate-grid">
+            <div><dt>Weekdays</dt><dd>₹2,000</dd></div>
+            <div><dt>Weekends</dt><dd>₹3,000</dd></div>
+            <div><dt>Holidays</dt><dd>₹6,000</dd></div>
+          </dl>
+          <ul class="tier-list stay-details">
+            <li><strong>Room includes</strong> Wi-Fi, hot water, air conditioning, parking, a toiletry kit and one bottle of water.</li>
+            <li><strong>Arrival and departure</strong> Check-in at 11:00 am and check-out at 10:00 am.</li>
+            <li><strong>Payment</strong> Full payment in advance is required to confirm your booking.</li>
+            <li><strong>Cancellation</strong> Let us know at least 2 days before check-in to receive a 50% refund.</li>
+          </ul>
+          <a class="btn btn-solid" href="#booking">Request a Booking</a>
+        </section>
 
         <div class="suite-tiers">
           <article class="tier-card reveal">
@@ -555,10 +572,10 @@
                 <li>Attached Bathroom with 24×7 Geyser</li>
               </ul>
               <div class="tier-footer">
-                <span class="tier-rate">Rates confirmed direct on WhatsApp</span>
+                <a class="tier-rate" href="#direct-rates">View rates per room</a>
                 <div class="tier-actions">
                   <button type="button" class="btn btn-outline btn-sm" data-open-360="0">View 360°</button>
-                  <button type="button" class="btn btn-solid btn-sm" data-select-room="AC Double Room" data-select-rooms="1">Inquire</button>
+                  <a class="btn btn-solid btn-sm" href="#booking">Inquire</a>
                 </div>
               </div>
             </div>
@@ -580,10 +597,10 @@
                 <li>Attached Geyser Bath &amp; Mirror Vanity</li>
               </ul>
               <div class="tier-footer">
-                <span class="tier-rate">Rates confirmed direct on WhatsApp</span>
+                <a class="tier-rate" href="#direct-rates">View rates per room</a>
                 <div class="tier-actions">
                   <button type="button" class="btn btn-outline btn-sm" data-open-360="1">View 360°</button>
-                  <button type="button" class="btn btn-accent btn-sm" data-select-room="Grand Balcony Suite" data-select-rooms="1">Inquire</button>
+                  <a class="btn btn-accent btn-sm" href="#booking">Inquire</a>
                 </div>
               </div>
             </div>
@@ -597,15 +614,15 @@
             <div class="tier-body">
               <span class="space-num">OPTION 03</span>
               <h3>Multi-Room Group Stay</h3>
-              <p>Reserve 2 to 4+ adjacent rooms along our quiet upper corridor—ideal for families visiting Mahabaleshwar Temple or friends exploring Gokarna’s coves.</p>
+              <p>Request up to 5 rooms in one booking, subject to availability.</p>
               <ul class="tier-list">
                 <li>Adjacent Rooms Along Private Corridor</li>
                 <li>Shared Upper Terrace &amp; Balcony Seating</li>
                 <li>CCTV Secured &amp; Inverter Power Backup</li>
-                <li>Flexible Check-In via Direct Host</li>
+                <li>Check-in at 11:00 am</li>
               </ul>
               <div class="tier-footer">
-                <span class="tier-rate">Custom group quote on WhatsApp</span>
+                <a class="tier-rate" href="#direct-rates">View rates per room</a>
                 <div class="tier-actions">
                   <button type="button" class="btn btn-outline btn-sm" data-open-360="3">Corridor 360°</button>
                   <button type="button" class="btn btn-solid btn-sm" data-select-room="Any Available" data-select-rooms="2">Inquire Group</button>
@@ -1082,7 +1099,7 @@
         <div class="faq-list reveal">
           <details class="faq-item" open>
             <summary>How does direct WhatsApp booking work?</summary>
-            <p>Fill out your dates, room preference, and guest count in the form below. Clicking <strong>Continue to WhatsApp</strong> prepares a neat summary addressed to <strong>+91 96068 95609</strong>—you’ll receive live availability, rates, and confirmation directly from Divine Stay Gokarna with zero platform commission.</p>
+            <p>Enter your dates, guest count and room preference, then tap <strong>Continue to WhatsApp</strong> to send your request to <strong>+91 76203 17229</strong>. The host will confirm availability and the rate for your dates. Full payment in advance is required to confirm the booking.</p>
           </details>
           <details class="faq-item">
             <summary>Are rooms air-conditioned with attached hot-water bathrooms?</summary>
@@ -1090,7 +1107,7 @@
           </details>
           <details class="faq-item">
             <summary>Can families or groups book multiple rooms together?</summary>
-            <p>Yes! You can request 1, 2, 3, or 4+ rooms in a single WhatsApp inquiry. Rooms sit along a bright, quiet upper corridor with access to breezy palm-view balconies.</p>
+            <p>Yes. You can request up to 5 rooms in one WhatsApp inquiry. Each room accommodates 2 guests plus one additional guest on a single mattress at no extra charge.</p>
           </details>
           <details class="faq-item">
             <summary>How do we find Divine Stay Gokarna on arrival?</summary>
@@ -1189,18 +1206,19 @@
           <span class="section-tag">07 / Direct Reservations</span>
           <h2 id="booking-title">Book Divine Stay Gokarna</h2>
           <p class="section-sub">
-            Share your preferred dates, room count, and room style directly with the host on WhatsApp. You’ll receive availability, current rates, and instant booking confirmation straight from the property.
+            Send your dates, guest count and room preference to the host on WhatsApp. The host will confirm availability and the applicable rate. Full payment in advance is required to confirm your booking.
           </p>
+          <p class="booking-rate-link"><a href="#direct-rates">View direct rates and cancellation terms</a></p>
           <p class="booking-rate-link"><a href="#booking-options">Compare online rates and availability</a></p>
 
           <div class="host-contact-card">
             <div class="host-badge">Direct Host Line · Gangavali, Gokarna</div>
             <div class="host-links-stack">
-              <a class="host-phone" href="https://wa.me/919606895609" target="_blank" rel="noopener noreferrer">
+              <a class="host-phone" href="https://wa.me/917620317229" target="_blank" rel="noopener noreferrer">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"></path>
                 </svg>
-                <span>WhatsApp +91 96068 95609</span>
+                <span>WhatsApp +91 76203 17229</span>
               </a>
               <a class="host-tel" href="tel:+919606895609">
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1213,9 +1231,9 @@
           </div>
 
           <div class="booking-steps">
-            <div class="step-item"><span>1</span> Select your dates, guests, room count &amp; preferred room style.</div>
+            <div class="step-item"><span>1</span> Select your dates, guest count, number of rooms and preferred room.</div>
             <div class="step-item"><span>2</span> Review your formatted WhatsApp inquiry live on the right.</div>
-            <div class="step-item"><span>3</span> Tap Send in WhatsApp to confirm availability &amp; direct rates.</div>
+            <div class="step-item"><span>3</span> Send your request in WhatsApp so the host can confirm availability and the rate for your dates.</div>
           </div>
         </div>
 
@@ -1238,11 +1256,11 @@
 
           <div class="dates">
             <div class="field">
-              <label for="arrival">Check-in</label>
+              <label for="arrival">Check-in <span>11:00 am</span></label>
               <input type="date" id="arrival" name="arrival" required>
             </div>
             <div class="field">
-              <label for="departure">Check-out</label>
+              <label for="departure">Check-out <span>10:00 am</span></label>
               <input type="date" id="departure" name="departure" required>
             </div>
           </div>
@@ -1252,7 +1270,7 @@
               <label for="guests">Guests</label>
               <div class="guest-stepper">
                 <button type="button" class="stepper-btn" id="guests-dec" aria-label="Decrease guests">&minus;</button>
-                <input id="guests" name="guests" type="number" inputmode="numeric" value="2" min="1" required>
+                <input id="guests" name="guests" type="number" inputmode="numeric" value="2" min="1" max="3" required>
                 <button type="button" class="stepper-btn" id="guests-inc" aria-label="Increase guests">+</button>
               </div>
             </div>
@@ -1263,19 +1281,24 @@
                 <option value="1" selected>1 Room</option>
                 <option value="2">2 Rooms</option>
                 <option value="3">3 Rooms</option>
-                <option value="4+">4+ Rooms</option>
+                <option value="4">4 Rooms</option>
+                <option value="5">5 Rooms</option>
               </select>
             </div>
 
             <div class="field">
-              <label for="room-type">Room style</label>
+              <label for="room-type">Preferred room</label>
               <select id="room-type" name="roomType">
-                <option value="AC Double Room" selected>AC Double Room</option>
-                <option value="Grand Balcony Suite">Grand Balcony Suite</option>
-                <option value="Any Available">Any Available</option>
+                <option value="Any Available" selected>Any available</option>
+                <option value="Room 1">Room 1</option>
+                <option value="Room 2">Room 2</option>
+                <option value="Room 3">Room 3</option>
+                <option value="Room 4">Room 4</option>
+                <option value="Room 5">Room 5</option>
               </select>
             </div>
           </div>
+          <p class="hint">Up to 3 guests per room. A single mattress for the third guest is included at no extra charge.</p>
 
           <div class="field">
             <label for="notes">Special requests <span>(optional)</span></label>
@@ -1333,13 +1356,13 @@
 
       <div class="footer-links">
         <a href="#virtual-tour">HD 360° Tour</a>
-        <a href="#suites">Suites</a>
+        <a href="#suites">Rooms &amp; Rates</a>
         <a href="#video-tour">Video Tour</a>
         <a href="#gokarna">Famous Places</a>
         <a href="#location">Location</a>
         <a href="#reviews">Guest reviews</a>
         <a href="tel:+919606895609">+91 96068 95609</a>
-        <a href="https://wa.me/919606895609" target="_blank" rel="noopener noreferrer">WhatsApp Host</a>
+        <a href="https://wa.me/917620317229" target="_blank" rel="noopener noreferrer">WhatsApp Host</a>
       </div>
     </div>
   </footer>
@@ -1353,7 +1376,7 @@
       </svg>
       <span>HD 360°</span>
     </button>
-    <a class="dock-btn dock-wa" href="https://wa.me/919606895609?text=Hello%20Divine%20Stay%20Gokarna%2C%20I%27d%20like%20to%20know%20about%20room%20availability." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <a class="dock-btn dock-wa" href="https://wa.me/917620317229?text=Hello%20Divine%20Stay%20Gokarna%2C%20I%27d%20like%20to%20know%20about%20room%20availability." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"></path>
       </svg>

@@ -2688,3 +2688,24 @@ html[data-mode="dark"] .host-badge { color: var(--accent); }
 @media (max-width: 360px) {
   .tool-pill-themes span:not(.swatch-dot) { display: none; }
 }
+
+/* Direct room rates and booking terms */
+.direct-rates { margin: 0 0 2rem; }
+.rate-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+  margin: 1.1rem 0;
+}
+.rate-grid > div {
+  padding: 0.8rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  text-align: center;
+}
+.rate-grid dt { color: var(--ink-muted); font-size: 0.85rem; }
+.rate-grid dd { margin: 0; color: var(--ink); font-size: clamp(1rem, 3vw, 1.55rem); font-weight: 700; }
+.stay-details { margin: 1.2rem 0; }
+.stay-details li + li { margin-top: 0.35rem; }
+.stay-details strong { display: block; color: var(--ink); }
+a.tier-rate { text-decoration: underline; text-underline-offset: 0.2em; }

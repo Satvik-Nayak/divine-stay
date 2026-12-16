@@ -145,27 +145,28 @@ footer small{opacity:.8}
 
 <section id="book" class="alt"><div class="wrap book">
 <div><div class="tag">Reservations</div><h2>Book your stay</h2>
+<p><a href="./#direct-rates">See room rates, amenities and booking terms</a></p>
 <p class="sub">Fill in your details and we’ll open WhatsApp with your booking request pre-filled. We’ll confirm availability and rates quickly.</p>
 <div class="contact" id="contact" style="margin-top:22px">
 <p>📞 <a href="tel:+919606895609"><b>+91 96068 95609</b></a></p>
-<p>💬 <a href="https://wa.me/919606895609" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+<p>💬 <a href="https://wa.me/917620317229" target="_blank" rel="noopener">WhatsApp +91 76203 17229</a></p>
 <p>📍 Dubbanashashi Rd, Dubbansasi, Bhavikodla, Gangavali–Gokarna, Karnataka 581319</p>
 <a class="btn mapbtn" href="https://maps.app.goo.gl/VEz881x2S3jitKN29" target="_blank" rel="noopener">📍 Open in Google Maps</a></div></div>
 <div class="panel"><form id="bf" novalidate>
 <div class="f"><label for="n">Full name</label><input id="n" required placeholder="Your name"></div>
 <div><label for="p">Phone / WhatsApp</label><input id="p" type="tel" required placeholder="+91 …"></div>
-<div><label for="g">Guests</label><select id="g"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
-<div><label for="ci">Check-in</label><input id="ci" type="date" required></div>
-<div><label for="co">Check-out</label><input id="co" type="date" required></div>
-<div><label for="r">Rooms</label><select id="r"><option>1</option><option>2</option><option>3</option><option>4+</option></select></div>
-<div><label for="t">Room type</label><select id="t"><option>AC Room</option><option>Any available</option></select></div>
+<div><label for="g">Guests</label><input id="g" type="number" min="1" max="15" step="1" value="2" required></div>
+<div><label for="ci">Check-in (11:00 am)</label><input id="ci" type="date" required></div>
+<div><label for="co">Check-out (10:00 am)</label><input id="co" type="date" required></div>
+<div><label for="r">Rooms</label><select id="r"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></div>
+<div><label for="t">Preferred room</label><select id="t"><option>Any available</option><option>Room 1</option><option>Room 2</option><option>Room 3</option><option>Room 4</option><option>Room 5</option></select></div>
 <div class="f"><label for="m">Message (optional)</label><textarea id="m" rows="3" placeholder="Special requests, arrival time…"></textarea></div>
 <div class="err" id="er"></div>
 <div class="f"><button type="submit" class="btn" style="width:100%;justify-content:center">💬 Send Booking Request on WhatsApp</button></div>
 </form></div></div></section>
 
 <footer><div class="logo" style="margin-bottom:6px">Divine <span>Stay</span></div><div>Homestay in Gangavali · Gokarna, Karnataka</div><small>© <span id="y"></span> Divine Stay. All rights reserved.</small></footer>
-<a class="wa" href="https://wa.me/919606895609?text=Hello%20Divine%20Stay%2C%20I%27d%20like%20to%20know%20about%20availability." target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<a class="wa" href="https://wa.me/917620317229?text=Hello%20Divine%20Stay%2C%20I%27d%20like%20to%20know%20about%20availability." target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
 <div class="v3" id="v3"><div id="vc"></div><div class="vt"><b id="vt"></b><button id="vx" aria-label="Close">✕</button></div><div id="ld">Loading 360° view…</div><div class="vh">👆 Drag to look around · scroll or pinch to zoom</div><button class="vn l" id="vp" aria-label="Previous">‹</button><button class="vn r" id="vn" aria-label="Next">›</button></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
@@ -179,11 +180,13 @@ function fmt(s){var d=new Date(s+'T00:00:00');return d.toLocaleDateString('en-IN
 $('bf').addEventListener('submit',function(e){e.preventDefault();
 var n=$('n').value.trim(),p=$('p').value.trim(),ci=$('ci').value,co=$('co').value;
 if(!n||!p||!ci||!co){$('er').textContent='Please fill in your name, phone and dates.';return}
+var guests=Number($('g').value),rooms=Number($('r').value);
+if(!Number.isInteger(guests)||guests<1||guests>rooms*3){$('er').textContent='Enter up to 3 guests per room.';return}
 if(co<=ci){$('er').textContent='Check-out must be after check-in.';return}
 $('er').textContent='';
 var nights=Math.round((new Date(co)-new Date(ci))/864e5);
-var msg='*Divine Stay – Booking Request*\n\nName: '+n+'\nPhone: '+p+'\nCheck-in: '+fmt(ci)+'\nCheck-out: '+fmt(co)+' ('+nights+' night'+(nights>1?'s':'')+')\nGuests: '+$('g').value+'\nRooms: '+$('r').value+'\nRoom type: '+$('t').value+($('m').value.trim()?'\nMessage: '+$('m').value.trim():'');
-window.open('https://wa.me/919606895609?text='+encodeURIComponent(msg),'_blank')});
+var msg='*Divine Stay – Booking Request*\n\nName: '+n+'\nPhone: '+p+'\nCheck-in: '+fmt(ci)+'\nCheck-out: '+fmt(co)+' ('+nights+' night'+(nights>1?'s':'')+')\nGuests: '+$('g').value+'\nRooms: '+$('r').value+'\nPreferred room: '+$('t').value+($('m').value.trim()?'\nMessage: '+$('m').value.trim():'');
+window.open('https://wa.me/917620317229?text='+encodeURIComponent(msg),'_blank')});
 var PN=PANOS,cur=0,R,S,C,M,lon=0,lat=0,auto=true,dn=false,sx,sy,sl,sa,fv=75,on=false,rdy=false;
 function setup(){if(rdy)return true;if(!window.THREE){$('ld').textContent='360° viewer could not load. Please check your connection.';return false}
 var el=$('vc');R=new THREE.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(window.devicePixelRatio||1,2));el.appendChild(R.domElement);

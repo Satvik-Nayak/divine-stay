@@ -858,7 +858,7 @@
       const nightsSuffix = nights >= 1 ? ` (${nights} ${nights === 1 ? 'night' : 'nights'})` : '';
       const guestCount = guestsInput.value || '2';
       const roomsVal = roomsCountSelect?.value || '1';
-      const styleVal = roomTypeSelect?.value || 'AC Double Room';
+      const roomPreference = roomTypeSelect?.value || 'Any Available';
 
       const message = [
         '*Divine Stay Gokarna – Booking Request*',
@@ -870,13 +870,14 @@
       message.push(`Check-out: ${checkOutText}${nightsSuffix}`);
       message.push(`Guests: ${guestCount}`);
       message.push(`Rooms: ${roomsVal}`);
-      message.push(`Room type: ${styleVal}`);
+      message.push(`Preferred room: ${roomPreference}`);
       const notes = notesInput.value.trim();
       if (notes) message.push(`Special requests: ${notes}`);
       return message;
     }
 
     function updateNightsAndPreview() {
+      guestsInput.max = String(Number(roomsCountSelect?.value || '1') * 3);
       const diffDays = getNightsCount();
       if (nightsPill) {
         if (diffDays >= 1) {
@@ -927,8 +928,10 @@
 
     incBtn?.addEventListener('click', () => {
       const current = parseInt(guestsInput.value || '2', 10);
-      guestsInput.value = String(current + 1);
-      updateNightsAndPreview();
+      if (current < Number(guestsInput.max)) {
+        guestsInput.value = String(current + 1);
+        updateNightsAndPreview();
+      }
     });
 
     bookingForm.addEventListener('submit', (event) => {
@@ -938,7 +941,7 @@
       if (!bookingForm.reportValidity()) return;
 
       const text = buildMessageLines().join('\n');
-      window.open(`https://wa.me/919606895609?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+      window.open(`https://wa.me/917620317229?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
     });
 
     copyInquiryBtn?.addEventListener('click', async () => {
